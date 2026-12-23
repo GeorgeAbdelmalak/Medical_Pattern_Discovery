@@ -1,0 +1,99 @@
+antecedents_str,disease,support,confidence,lift
+"chills, fatigue, high_fever, vomiting",Typhoid,0.023170731707317073,0.37254901960784315,15.2745
+"abdominal_pain, dark_urine, loss_of_appetite, nausea, vomiting, yellowing_of_eyes, yellowish_skin",Hepatitis E,0.01951219512195122,0.37209302325581395,15.2558
+"abdominal_pain, dark_urine, joint_pain, loss_of_appetite, yellowing_of_eyes, yellowish_skin",Hepatitis E,0.020731707317073172,0.3695652173913043,15.1522
+"abdominal_pain, joint_pain, loss_of_appetite, nausea, vomiting, yellowing_of_eyes",Hepatitis E,0.020731707317073172,0.3695652173913043,15.1522
+"abdominal_pain, joint_pain, loss_of_appetite, vomiting, yellowing_of_eyes, yellowish_skin",Hepatitis E,0.020731707317073172,0.3695652173913043,15.1522
+"abdominal_pain, dark_urine, fatigue, loss_of_appetite, yellowing_of_eyes, yellowish_skin",Hepatitis E,0.020731707317073172,0.3695652173913043,15.1522
+"abdominal_pain, joint_pain, loss_of_appetite, nausea, yellowing_of_eyes, yellowish_skin",Hepatitis E,0.020731707317073172,0.3695652173913043,15.1522
+"fatigue, loss_of_appetite, nausea, yellowing_of_eyes",Hepatitis E,0.02195121951219512,0.3673469387755102,15.0612
+"chills, fatigue, headache, high_fever",Typhoid,0.023170731707317073,0.36538461538461536,14.9808
+"abdominal_pain, dark_urine, loss_of_appetite, nausea",Hepatitis E,0.02195121951219512,0.36,14.76
+"abdominal_pain, dark_urine, loss_of_appetite, vomiting",Hepatitis E,0.02195121951219512,0.36,14.76
+"abdominal_pain, joint_pain, loss_of_appetite",Hepatitis E,0.023170731707317073,0.3584905660377358,14.6981
+"abdominal_pain, fatigue, loss_of_appetite",Hepatitis E,0.023170731707317073,0.3584905660377358,14.6981
+"chills, fatigue, vomiting",Typhoid,0.023170731707317073,0.3584905660377358,14.6981
+"chest_pain, vomiting",Tuberculosis,0.023170731707317073,0.3584905660377358,14.6981
+"abdominal_pain, joint_pain, nausea, vomiting, yellowing_of_eyes, yellowish_skin",Hepatitis E,0.01951219512195122,0.35555555555555557,14.5778
+"fatigue, nausea, yellowing_of_eyes",Hepatitis E,0.02195121951219512,0.35294117647058826,14.4706
+"abdominal_pain, dark_urine, vomiting, yellowing_of_eyes",Hepatitis E,0.02195121951219512,0.35294117647058826,14.4706
+"fatigue, loss_of_appetite, nausea, vomiting",Dengue,0.02195121951219512,0.35294117647058826,14.4706
+"chills, headache, high_fever, vomiting",Typhoid,0.02195121951219512,0.35294117647058826,14.4706
+"itching, skin_rash",Chicken pox,0.02195121951219512,0.35294117647058826,14.4706
+"chills, fatigue, headache",Typhoid,0.023170731707317073,0.35185185185185186,14.4259
+"fatigue, high_fever, nausea",Typhoid,0.023170731707317073,0.35185185185185186,14.4259
+"chills, headache, nausea",Dengue,0.023170731707317073,0.35185185185185186,14.4259
+"joint_pain, loss_of_appetite, yellowing_of_eyes",Hepatitis E,0.023170731707317073,0.35185185185185186,14.4259
+"abdominal_pain, fatigue, yellowing_of_eyes",Hepatitis E,0.023170731707317073,0.35185185185185186,14.4259
+"fatigue, headache, nausea",Dengue,0.023170731707317073,0.35185185185185186,14.4259
+"headache, high_fever, nausea",Dengue,0.023170731707317073,0.35185185185185186,14.4259
+"chills, high_fever, nausea",Typhoid,0.023170731707317073,0.35185185185185186,14.4259
+"abdominal_pain, fatigue, high_fever",Typhoid,0.023170731707317073,0.35185185185185186,14.4259
+"malaise, phlegm",Tuberculosis,0.024390243902439025,0.3508771929824561,14.386
+"excessive_hunger, irritability",Hypoglycemia,0.024390243902439025,0.3508771929824561,14.386
+"loss_of_appetite, mild_fever",Tuberculosis,0.024390243902439025,0.3508771929824561,14.386
+"abdominal_pain, dark_urine, fatigue, vomiting",Hepatitis E,0.020731707317073172,0.3469387755102041,14.2245
+"fatigue, loss_of_appetite, nausea, yellowish_skin",Hepatitis E,0.020731707317073172,0.3469387755102041,14.2245
+"abdominal_pain, fatigue, vomiting, yellowish_skin",Hepatitis E,0.020731707317073172,0.3469387755102041,14.2245
+"dark_urine, fatigue, loss_of_appetite",Hepatitis E,0.02195121951219512,0.34615384615384615,14.1923
+"fatigue, joint_pain, nausea",Dengue,0.02195121951219512,0.34615384615384615,14.1923
+"dark_urine, loss_of_appetite, vomiting",Hepatitis E,0.02195121951219512,0.34615384615384615,14.1923
+"dark_urine, joint_pain, loss_of_appetite",Hepatitis E,0.02195121951219512,0.34615384615384615,14.1923
+"joint_pain, loss_of_appetite, yellowish_skin",Hepatitis E,0.02195121951219512,0.34615384615384615,14.1923
+"abdominal_pain, dark_urine, nausea",Hepatitis E,0.02195121951219512,0.34615384615384615,14.1923
+"breathlessness, sweating",Tuberculosis,0.02195121951219512,0.34615384615384615,14.1923
+"dark_urine, loss_of_appetite, nausea",Hepatitis E,0.02195121951219512,0.34615384615384615,14.1923
+"high_fever, skin_rash",Chicken pox,0.02195121951219512,0.34615384615384615,14.1923
+"breathlessness, chest_pain",Tuberculosis,0.023170731707317073,0.34545454545454546,14.1636
+"abdominal_pain, joint_pain",Hepatitis E,0.023170731707317073,0.34545454545454546,14.1636
+"blurred_and_distorted_vision, excessive_hunger",Hypoglycemia,0.023170731707317073,0.34545454545454546,14.1636
+"high_fever, loss_of_appetite, malaise",Tuberculosis,0.023170731707317073,0.34545454545454546,14.1636
+"excessive_hunger, fatigue",Hypoglycemia,0.023170731707317073,0.34545454545454546,14.1636
+"cough, malaise",Tuberculosis,0.023170731707317073,0.34545454545454546,14.1636
+"chest_pain, sweating",Tuberculosis,0.023170731707317073,0.34545454545454546,14.1636
+swelled_lymph_nodes,Tuberculosis,0.024390243902439025,0.3448275862068966,14.1379
+"chest_pain, malaise",Tuberculosis,0.024390243902439025,0.3448275862068966,14.1379
+"breathlessness, cough",Tuberculosis,0.02195121951219512,0.33962264150943394,13.9245
+"breathlessness, fatigue",Tuberculosis,0.02195121951219512,0.33962264150943394,13.9245
+"diarrhoea, nausea",Typhoid,0.02195121951219512,0.33962264150943394,13.9245
+"abdominal_pain, fatigue, nausea",Typhoid,0.02195121951219512,0.33962264150943394,13.9245
+"headache, high_fever, vomiting",Dengue,0.02195121951219512,0.33962264150943394,13.9245
+"fatigue, vomiting, yellowing_of_eyes",Hepatitis E,0.02195121951219512,0.33962264150943394,13.9245
+"dark_urine, vomiting, yellowing_of_eyes",hepatitis A,0.02195121951219512,0.33962264150943394,13.9245
+"fatigue, headache, vomiting",Dengue,0.02195121951219512,0.33962264150943394,13.9245
+"dark_urine, fatigue, yellowing_of_eyes",Hepatitis B,0.02195121951219512,0.33962264150943394,13.9245
+"chills, headache, vomiting",Dengue,0.02195121951219512,0.33962264150943394,13.9245
+"headache, malaise",Chicken pox,0.023170731707317073,0.3392857142857143,13.9107
+dizziness,Cervical spondylosis,0.023170731707317073,0.3392857142857143,13.9107
+"chills, nausea",Dengue,0.023170731707317073,0.3392857142857143,13.9107
+"chills, muscle_pain",Malaria,0.023170731707317073,0.3392857142857143,13.9107
+"abdominal_pain, high_fever",Typhoid,0.023170731707317073,0.3392857142857143,13.9107
+"fatigue, irritability",Hyperthyroidism,0.023170731707317073,0.3392857142857143,13.9107
+"joint_pain, yellowing_of_eyes",hepatitis A,0.023170731707317073,0.3392857142857143,13.9107
+"high_fever, muscle_pain",Malaria,0.023170731707317073,0.3392857142857143,13.9107
+"muscle_pain, vomiting",Malaria,0.023170731707317073,0.3392857142857143,13.9107
+mild_fever,hepatitis A,0.024390243902439025,0.3389830508474576,13.8983
+phlegm,Tuberculosis,0.024390243902439025,0.3389830508474576,13.8983
+"chest_pain, chills",Tuberculosis,0.023170731707317073,0.3333333333333333,13.6667
+"abdominal_pain, itching",Chronic cholestasis,0.02195121951219512,0.3333333333333333,13.6667
+loss_of_balance,Hypertension,0.023170731707317073,0.3333333333333333,13.6667
+blurred_and_distorted_vision,Diabetes,0.023170731707317073,0.3333333333333333,13.6667
+"breathlessness, high_fever",Bronchial Asthma,0.02195121951219512,0.3333333333333333,13.6667
+"muscle_pain, nausea",Malaria,0.023170731707317073,0.3333333333333333,13.6667
+"joint_pain, yellowish_skin",hepatitis A,0.02195121951219512,0.3333333333333333,13.6667
+"fatigue, joint_pain",Dengue,0.02195121951219512,0.3333333333333333,13.6667
+"fatigue, itching",Jaundice,0.02195121951219512,0.3333333333333333,13.6667
+"chest_pain, fatigue",Tuberculosis,0.023170731707317073,0.3333333333333333,13.6667
+"chest_pain, high_fever",Tuberculosis,0.023170731707317073,0.3333333333333333,13.6667
+"dark_urine, joint_pain",hepatitis A,0.02195121951219512,0.3333333333333333,13.6667
+"dark_urine, nausea",hepatitis A,0.02195121951219512,0.3333333333333333,13.6667
+"chills, cough",Tuberculosis,0.02195121951219512,0.3333333333333333,13.6667
+"chills, sweating",Malaria,0.02195121951219512,0.3333333333333333,13.6667
+"itching, yellowish_skin",Chronic cholestasis,0.02195121951219512,0.3333333333333333,13.6667
+"itching, loss_of_appetite",Chronic cholestasis,0.02195121951219512,0.3333333333333333,13.6667
+"headache, muscle_pain",Malaria,0.023170731707317073,0.3333333333333333,13.6667
+"high_fever, sweating",Malaria,0.02195121951219512,0.3333333333333333,13.6667
+"fatigue, vomiting, yellowish_skin",Jaundice,0.020731707317073172,0.3333333333333333,13.6667
+"high_fever, loss_of_appetite, vomiting",Dengue,0.02195121951219512,0.3333333333333333,13.6667
+"dark_urine, fatigue, vomiting",Jaundice,0.020731707317073172,0.3333333333333333,13.6667
+"fatigue, nausea, yellowish_skin",Hepatitis C,0.020731707317073172,0.3333333333333333,13.6667
